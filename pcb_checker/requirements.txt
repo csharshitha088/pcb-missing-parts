@@ -1,0 +1,8 @@
+# Tested on Python 3.11 and 3.12 (3.12 used for development).
+# streamlit and streamlit-drawable-canvas are pinned TOGETHER on purpose:
+# newer Streamlit versions removed an internal function the drawing widget needs.
+streamlit==1.38.0
+streamlit-drawable-canvas==0.9.3
+opencv-python-headless>=4.9,<6
+numpy>=1.26
+Pillow>=10.3,<11
